@@ -1,0 +1,40 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Virtual env
+.venv/
+.python-version
+
+# Editor / OS noise
+.vscode/
+.idea/
+
+# Local profile (contains personal preferences)
+my_profile.txt
+
+# Generated outputs / exports
+*.html
+*.xlsx
+*.xml
+*_ranked.csv
+*_new_build.csv
+*_new_build.html
+*_reviews.md
+idealista_*.csv
+salamanka_*.csv
+salamanka_*.html
+zaragoza/*.csv
+zaragoza/*.html
+zaragoza/*_reviews.md
+barcelona/*.csv
+barcelona/*.html
+valencia/*.csv
+valencia/*.html
+alicante/*.csv
+alicante/*.html
+malaga/*.csv
+malaga/*.html
+la_coruna/*.csv
+la_coruna/*.html
+
