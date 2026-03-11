@@ -10,6 +10,9 @@ __pycache__/
 .vscode/
 .idea/
 
+# Temporary installers / downloads
+.tmp_gh_install/
+
 # Local profile (contains personal preferences)
 my_profile.txt
 
